@@ -1,0 +1,2 @@
+# GURU
+Astrology Mobile App
